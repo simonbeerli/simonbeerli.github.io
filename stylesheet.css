@@ -17,27 +17,9 @@ button{
   top: 15px;
 }
 /* Comments should have the same syntax in html and css */
-.navbutton{
+/*.navbutton{
 }
+*/
 .navbar{
-    font-size:large
+  font-size:large
 }
-
-/*.homeButton{
-  position: static;
-  display: flex;
-  top: 5%;
-  right: 60%;
-}
-.cvButton{
-  position: static;
-  display: flex;
-  top: 5%;
-  right: 55%;
-  
-}.gradesButton{
-  position: static;
-  display: flex;
-  top: 5%;
-  right: 45%;
-} */
