@@ -23,3 +23,8 @@ button{
 .navbar{
   font-size:large
 }
+.about-section{
+  width: 100px;
+  height: 100px;
+  background-color:rgb(192, 192, 192);
+}
